@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /confidentialitate
+
+Sitemap: https://mediaevent.ro/sitemap.xml
